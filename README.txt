@@ -1,0 +1,1 @@
+Premium Daniel C. site package\n\nFiles:\n- index.html\n- style.css\n- script.js\n- images/*\n\nTo preview: open the folder in VS Code and open index.html or use Live Server.\nTo publish on Netlify: drag the whole folder into Netlify manual deploy.\nYou can replace any image in the images folder later with real project photos using the same filenames.\n
