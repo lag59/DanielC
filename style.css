@@ -60,7 +60,7 @@ a{text-decoration:none;color:inherit}
 }
 
 .brand{display:flex;align-items:center;gap:14px}
-.brand img{width:110px;height:110px;object-fit:contain}
+.brand img{width:160px;height:160px;object-fit:contain}
 .brand strong{display:block;font-size:1.35rem}
 .brand span{
   display:block;
@@ -412,7 +412,7 @@ a{text-decoration:none;color:inherit}
 }
 
 .site-footer img{
-  width:260px;
+  width:360px;
   margin:0 auto 20px;
   opacity:0.35;
   filter:brightness(1.4) saturate(0.4)
